@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="Name">Name:</label>
+    <input type="text" id="Name">
+    <label for="Age">Age:</label>
+    <input type="number" id="Age" min="0">
+    <label for="Gender">Gender:</label>
+    <select name="Gender" id="Gender">
+        <option value="">Select a Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select>
+    <label>
+        <input type="checkbox" id="student">
+        Are you a student?
+    </label>
+    <button id="Submit">Submit</button>
+    <p class="paragraph">Your name is <span id="namel"></span></p>
+    <p class="paragraph">Your age is <span id="agel"></span></p>
+    <p class="paragraph">You gender is <span id="genderl"></span></p>
+    <p class="paragraph"><span id="studentl"></span></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
